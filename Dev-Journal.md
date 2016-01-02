@@ -1,0 +1,18 @@
+# BattleShip development journal
+
+This wiki documents my experience with the previously proposed technology mix for the development of a BattleShip clone. The objective is to evaluate the development process. As an expected result, the learning curve and the quality of the interplay of the tools and technologies is described.
+
+## Day 1
+
+Summary
+* Idea
+* Tools
+* Basic setup 
+
+## Day 2
+
+Summary
+* Installation of the dev environment
+
+## Day 3
+
