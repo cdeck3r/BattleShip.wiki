@@ -5,9 +5,9 @@ This wiki documents my experience with the previously proposed technology mix fo
 ## [Day 1](DevDay1)
 
 Summary
-* Idea
-* Tools
-* Basic setup 
+* Idea and background
+* Description of tool selections
+* Initial project ramp up
 
 ## Day 2
 
