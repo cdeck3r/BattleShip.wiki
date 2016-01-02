@@ -3,6 +3,15 @@
 The project was started by my interest and curiosity to try out some software development technologies.
 I have recently read several blogs and articles on user stories, microservices, UML or modeling driven approaches, programming languages. They cover a broad spectrum of activities during a software development and I wondered how they may work together in a little software project.
 
+Dev Day 1 only contains some initial activities: 
+* Setup Github account
+* Learn basic markdown
+* Setup <http://waffle.io> account 
+* Description of tool selections
+
+It is worth to note that these ramp up activities output basically text framing the project idea. It took quite some time and should not be underestimated.
+
+## Background 
 My first idea was to put them together and simply hack some tutorial examples. However, a better experience is gained to run through the basic software development activities. Finally, a documentation of this experience helps to understand some decisions and to find out how disparate technologies work together in a dev environment.
 
 Some technologies / approaches I found interesting
@@ -16,12 +25,6 @@ Some of them I have already used, but often in single instances and not througho
 
 The ultimate promise of using tools and processes is to develop better quality software faster. This establishes a software engineering process. 
 In most software development activities it is crucial to find the right trade-off to what extend a single tool is used. Although UML can be used to specify a software system in detail, the expected result is code and not the best UML model. Software tests are important, but how quickly can someone create some basic _valuable_ unit tests automatically. Finally, a question I was most interested in was how smoothly can these different tools used together. In practice, we see a lot of changes during the development. Using tools might make it more difficult to adapt to these changes, keeping artifacts in sync or trace modification. 
-
-Day 1 was full of basic setup activities:
-* Setup Github account
-* learn basic markdown
-* setup <http://waffle.io> account 
-* Tooling 
 
 ## Github
 Nice tool for software version and lot of related software activities. Account setup was easy apart from choosing a cool user name. #-)
