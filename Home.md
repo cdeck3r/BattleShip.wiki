@@ -9,7 +9,7 @@ Summary
 * Description of tool selections
 * Initial project ramp up
 
-## Day 2
+## [Day 2](DevDay2)
 
 Summary
 * Installation of the dev environment
