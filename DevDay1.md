@@ -30,6 +30,8 @@ There is no final conclusion. So, I decided to go for a flat structure, e.g. eac
 
 Markdown was easy to learn. However, I took me a some back and forth to familiarize myself with the corresponding rendering of some markups.
 
+Github also contains the wiki pages for this development journal documenting my activities.
+
 ## User story mapping
 I want to use user stories to describe the application. It should also serve as an approach to communicate the application to other readers. It is not a replacement for requirements, but I also don't want to write a formal list of requirements. It is unclear to me, whether it is possible to compile a list of functional / non-functional requirements during the project using user stories. The BattleShip game has simple and well-known rules. This enables one to recognize requirements or to find gaps. My hope is that story cards, recorded tasks/issues, and graphical model may somehow form the requirements. However, this strongly distributed list makes it difficult for someone to compile a list.
 
