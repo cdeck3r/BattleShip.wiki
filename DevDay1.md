@@ -82,3 +82,8 @@ Software tests adhere to software quality. However, writing tests is always pain
 
 Clearly, automatic test generation is not complete. A recent [scientific publication](http://homes.cs.washington.edu/~rjust/publ/unit_test_generation_effectiveness_ase_2015.pdf) found bug detection rates of more than 50% using a combination of various automatic approaches. However, only 19.9% of generated test suites have found bugs, i.e. 80% of all test suites did not contribute to bug finding which renders them redundant. 
 Despite the low detection rate, no one likes to start from scratch when writing tests. Maybe automatic test generation lowers the entry barrier and motivates me to write other unit tests. Still, in my opinion these frameworks may perform well for regression testing. 
+
+## Development Environment
+Java will be the primary programming language. [Eclipse](https://eclipse.org/) will be the primary IDE, because for most of the aforementioned technologies there is an Eclipse pluging available.
+
+The development environment should be isolated from the rest of the system. I want to reproduce and share the environment.
