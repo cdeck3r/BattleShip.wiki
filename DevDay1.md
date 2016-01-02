@@ -4,9 +4,8 @@ The project was started by my interest and curiosity to try out some software de
 I have recently read several blogs and articles on user stories, microservices, UML or modeling driven approaches, programming languages. They cover a broad spectrum of activities during a software development and I wondered how they may work together in a little software project.
 
 Dev Day 1 only contains some initial activities: 
-* Setup Github account
+* Setup Github - account, issue tracking, and wiki
 * Learn basic markdown
-* Setup <http://waffle.io> account 
 * Description of tool selections
 
 It is worth to note that these ramp up activities output basically text framing the project idea. It took quite some time and should not be underestimated.
@@ -35,8 +34,6 @@ Markdown was easy to learn. However, I took me a some back and forth to familiar
 ### Issue tracking
 A feature required to track and trace concrete work items. I did know [Trello](http://www.trello.com) before and I am a fan of this type of organization. I learned that there are similar approaches for Github, namely [waffle.io](http://waffle.io). There is also the possibility to connect Trello with Github, i.e. Trello cards become Github issues and vice versa and stay in sync when they change their status. The easiest way is to get a Trello business account (paid account), because Trello supports Github. There are other approaches to achieve this with the free Trello accounts. Just search github. However, I didn't want to spend too much time on the setup and went to waffle.io, which nicely and tightly integrates with Github. 
 
-It remains an open question how tightly the issue tracking should integrate with user stories or concrete requirements. Such an integration would enable a better tracking. There are [other opinions](http://forum.terasology.org/threads/organizing-all-the-things-with-waffle-io-trello-and-maybe-some-bounties.1173/) saying that tools like Trello and issue tracking are used for completely different things. Therefore, a transformation from Trello cards in GitHub issues is not applicable. One reminder: User stories serve for understanding or communication between different parties. They are not requirements. Issues/Tasks are not requirements or stories as well. So, it is not sufficient to take a card's text and put it into an issue. The level of granularity and the meaning are different as well. So, the step from stories cards to issues may still be a larger one. 
-
 ### Dev Journal
 Github also contains the wiki pages for this development journal documenting my activities.
 
@@ -45,9 +42,14 @@ The ultimate promise of using tools and processes is to develop better quality s
 In most software development activities it is crucial to find the right trade-off to what extend a single tool is used. Although UML can be used to specify a software system in detail, the expected result is code and not the best UML model. Software tests are important, but how quickly can someone create some basic _valuable_ unit tests automatically. Finally, a question I was most interested in was how smoothly can these different tools used together. In practice, we see a lot of changes during the development. Using tools might make it more difficult to adapt to these changes, keeping artifacts in sync or trace modification. 
 
 ### User story mapping
+
 I want to use user stories to describe the application. It should also serve as an approach to communicate the application to other readers. It is not a replacement for requirements, but I also don't want to write a formal list of requirements. It is unclear to me, whether it is possible to compile a list of functional / non-functional requirements during the project using user stories. The BattleShip game has simple and well-known rules. This enables one to recognize requirements or to find gaps. My hope is that story cards, recorded tasks/issues, and graphical model may somehow form the requirements. However, this strongly distributed list makes it difficult for someone to compile a list.
 
 There are some tools out there supporting cranking out user stories for an application. However, in the first step it is recommended to use plain boards and cards or post-its. An often cited tool is [Trello](http://www.trello.com). However, it is limited in its ability to slice stories. I decided to give [StoriesOnBoard](http://storiesonboard.com/) a trial. 
+
+It remains an open question how tightly the user stories or concrete requirements should integrate with issue tracking. Such an integration would enable a better tracking. There are [other opinions](http://forum.terasology.org/threads/organizing-all-the-things-with-waffle-io-trello-and-maybe-some-bounties.1173/) saying that tools like Trello and issue tracking are used for completely different things. Therefore, a transformation from Trello cards in GitHub issues is not applicable. 
+
+**A reminder:** User stories serve for understanding or communication between different parties. They are not requirements. Issues/Tasks are not requirements or stories as well. So, it is not sufficient to take a card's text and put it into an issue. The level of granularity and the meaning are different as well. So, the step from stories cards to issues may still be a larger one. 
 
 Currently, storiesonboard integrates with Trello, enabling the generation of concrete tasks/issues from stories to Trello cards, which are considered as issues. In the future, storiesonboard may also integrate with waffle.io.
 
