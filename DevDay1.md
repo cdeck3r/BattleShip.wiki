@@ -25,11 +25,11 @@ Some of them I have already used, but often in single instances and not througho
 ## GitHub
 GitHub was chosen to host all projects artifacts. This includes, documents, descriptions, code. It is a nice tool for software version control and provides support for a lot of related software activities. Account setup was easy apart from choosing a cool user name. #-)
 
+Markdown was easy to learn. However, I took me a some back and forth to familiarize myself with the corresponding rendering of some markups.
+
 ### Repo organization
 I intent to use github to store other software projects, too. I found that there is an [ongoing discussion](http://stackoverflow.com/questions/11852982/arrange-repositories-in-folders-on-github) on how to organize a large set of different repositories someone may create over time. 
 There is no final conclusion. So, I decided to go for a flat structure, e.g. each software project gets its own repo. In the future, GitHub may introduce a feature to structure these repos hierarchically.
-
-Markdown was easy to learn. However, I took me a some back and forth to familiarize myself with the corresponding rendering of some markups.
 
 ### Issue tracking
 A feature required to track and trace concrete work items. I did know [Trello](http://www.trello.com) before and I am a fan of this type of organization. I learned that there are similar approaches for Github, namely [waffle.io](http://waffle.io). There is also the possibility to connect Trello with Github, i.e. Trello cards become Github issues and vice versa and stay in sync when they change their status. The easiest way is to get a Trello business account (paid account), because Trello supports Github. There are other approaches to achieve this with the free Trello accounts. Just search github. However, I didn't want to spend too much time on the setup and went to waffle.io, which nicely and tightly integrates with Github. 
