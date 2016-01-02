@@ -23,42 +23,46 @@ Some technologies / approaches I found interesting
 * automatic test generation
 Some of them I have already used, but often in single instances and not throughout an entire project. 
 
-The ultimate promise of using tools and processes is to develop better quality software faster. This establishes a software engineering process. 
-In most software development activities it is crucial to find the right trade-off to what extend a single tool is used. Although UML can be used to specify a software system in detail, the expected result is code and not the best UML model. Software tests are important, but how quickly can someone create some basic _valuable_ unit tests automatically. Finally, a question I was most interested in was how smoothly can these different tools used together. In practice, we see a lot of changes during the development. Using tools might make it more difficult to adapt to these changes, keeping artifacts in sync or trace modification. 
+## GitHub
+GitHub was chosen to host all projects artifacts. This includes, documents, descriptions, code. It is a nice tool for software version control and provides support for a lot of related software activities. Account setup was easy apart from choosing a cool user name. #-)
 
-## Github
-Nice tool for software version and lot of related software activities. Account setup was easy apart from choosing a cool user name. #-)
+### Repo organization
 I intent to use github to store other software projects, too. I found that there is an [ongoing discussion](http://stackoverflow.com/questions/11852982/arrange-repositories-in-folders-on-github) on how to organize a large set of different repositories someone may create over time. 
 There is no final conclusion. So, I decided to go for a flat structure, e.g. each software project gets its own repo. In the future, GitHub may introduce a feature to structure these repos hierarchically.
 
 Markdown was easy to learn. However, I took me a some back and forth to familiarize myself with the corresponding rendering of some markups.
 
-Github also contains the wiki pages for this development journal documenting my activities.
-
-## User story mapping
-I want to use user stories to describe the application. It should also serve as an approach to communicate the application to other readers. It is not a replacement for requirements, but I also don't want to write a formal list of requirements. It is unclear to me, whether it is possible to compile a list of functional / non-functional requirements during the project using user stories. The BattleShip game has simple and well-known rules. This enables one to recognize requirements or to find gaps. My hope is that story cards, recorded tasks/issues, and graphical model may somehow form the requirements. However, this strongly distributed list makes it difficult for someone to compile a list.
-
-There are some tools out there supporting cranking out user stories for an application. However, in the first step it is recommended to use plain boards and cards or post-its. An often cited tool is [Trello](http://www.trello.com). However, it is limited in its ability to slice stories. I decided to give [StoriesOnBoard](http://storiesonboard.com/) a trial. 
-
-## Issue tracking
+### Issue tracking
 A feature required to track and trace concrete work items. I did know [Trello](http://www.trello.com) before and I am a fan of this type of organization. I learned that there are similar approaches for Github, namely [waffle.io](http://waffle.io). There is also the possibility to connect Trello with Github, i.e. Trello cards become Github issues and vice versa and stay in sync when they change their status. The easiest way is to get a Trello business account (paid account), because Trello supports Github. There are other approaches to achieve this with the free Trello accounts. Just search github. However, I didn't want to spend too much time on the setup and went to waffle.io, which nicely and tightly integrates with Github. 
 
 It remains an open question how tightly the issue tracking should integrate with user stories or concrete requirements. Such an integration would enable a better tracking. There are [other opinions](http://forum.terasology.org/threads/organizing-all-the-things-with-waffle-io-trello-and-maybe-some-bounties.1173/) saying that tools like Trello and issue tracking are used for completely different things. Therefore, a transformation from Trello cards in GitHub issues is not applicable. One reminder: User stories serve for understanding or communication between different parties. They are not requirements. Issues/Tasks are not requirements or stories as well. So, it is not sufficient to take a card's text and put it into an issue. The level of granularity and the meaning are different as well. So, the step from stories cards to issues may still be a larger one. 
 
+### Dev Journal
+Github also contains the wiki pages for this development journal documenting my activities.
+
+## Tools
+The ultimate promise of using tools and processes is to develop better quality software faster. This establishes a software engineering process. 
+In most software development activities it is crucial to find the right trade-off to what extend a single tool is used. Although UML can be used to specify a software system in detail, the expected result is code and not the best UML model. Software tests are important, but how quickly can someone create some basic _valuable_ unit tests automatically. Finally, a question I was most interested in was how smoothly can these different tools used together. In practice, we see a lot of changes during the development. Using tools might make it more difficult to adapt to these changes, keeping artifacts in sync or trace modification. 
+
+### User story mapping
+I want to use user stories to describe the application. It should also serve as an approach to communicate the application to other readers. It is not a replacement for requirements, but I also don't want to write a formal list of requirements. It is unclear to me, whether it is possible to compile a list of functional / non-functional requirements during the project using user stories. The BattleShip game has simple and well-known rules. This enables one to recognize requirements or to find gaps. My hope is that story cards, recorded tasks/issues, and graphical model may somehow form the requirements. However, this strongly distributed list makes it difficult for someone to compile a list.
+
+There are some tools out there supporting cranking out user stories for an application. However, in the first step it is recommended to use plain boards and cards or post-its. An often cited tool is [Trello](http://www.trello.com). However, it is limited in its ability to slice stories. I decided to give [StoriesOnBoard](http://storiesonboard.com/) a trial. 
+
 Currently, storiesonboard integrates with Trello, enabling the generation of concrete tasks/issues from stories to Trello cards, which are considered as issues. In the future, storiesonboard may also integrate with waffle.io.
 
-## UML 
+### UML 
 Actually, I wanted to document and partly generate the software's domain model using UML. My current favorite tool is [StarUML2](http://staruml.io). In my experience, during the software development, the UML artifacts and the code will disparate more and more. It makes UML models basically useless for documentation apart from the very basic ones like context diagrams. For the latter one, we do not really need UML. 
 
-### UMPLE
+#### UMPLE
 However, about half a year ago I found [UMPLE](http://umple.org). It integrates nicely with Eclipse. The tutorials look promising. One the one hand, one has a graphical model, e.g. for understanding and documentation, and on the other hand it generates Java codes. UMPLE aligns strongly programming and modelling. Both, model and code will stay better in sync. The downside is that generated code should not be changed manually. I'm keen to see how practical this is.
 
-### State charts
+#### State charts
 I also love the idea of generating some behavior from UML statecharts. The motivation is to separate better the behavior from the structure. This might enable that parts can be better tested or simulated. A software can be designed this way as the article on [state based programming](https://en.wikipedia.org/wiki/Automata-based_programming) in Wikipedia suggests. I don't know how practical the approach is for my purposes, so let's try. 
 
 A [stackoverflow discussion](http://stackoverflow.com/questions/1422480/graphical-finite-state-machine-editor) lists some tools. I looked in more detail into [Yakindu's statechart tools](http://www.statecharts.org/), where one can graphically design, simulate and generate code from the state machines.
 
-## Microservices
+### Microservices
 This a current hype topic. Lot's of articles and blogs discuss this type of architectural style. A good intro is [Fowler's article](http://martinfowler.com/articles/microservices.html), as well as his [criticism](http://martinfowler.com/bliki/MonolithFirst.html) and an [interesting reply](http://martinfowler.com/articles/dont-start-monolith.html) by Stefan Tilkov. It's a very lively topic.
 
 In a microservice approach, the _application_ is decomposed in self-contained services which interact via simple protocols, e.g. REST. A microservices based application is inherently a distributed application, even if it runs on a single computer.
@@ -69,7 +73,7 @@ A very interesting tool I found in my research is [Jolie](http://www.jolie-lang.
 
 Decomposing an application in manageable parts is always a good engineering approach. Let's try Jolie.
 
-## Unit Test Generation
+### Unit Test Generation
 Software tests adhere to software quality. However, writing tests is always pain. ;-) The Test-first approach enforces the writing tests, but it still isn't fun. Generating a basic and _valuable_ set of unit tests is a great idea. I may not only add to bug finding, but may contribute to regression testing. Incrementally developed software may strongly benefit from it. Finally, it is more fun to adapt some parameters and define test values and let the computer do the work than writing complete tests. Two free tools I found very promising
 * [Randoop](https://randoop.github.io/randoop/)
 * [Evosuite](http://www.evosuite.org/)
