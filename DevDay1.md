@@ -86,4 +86,4 @@ Despite the low detection rate, no one likes to start from scratch when writing 
 ## Development Environment
 Java will be the primary programming language. [Eclipse](https://eclipse.org/) will be the primary IDE, because for most of the aforementioned technologies there is an Eclipse pluging available.
 
-The development environment should be isolated from the rest of the system. I want to reproduce and share the environment.
+The development environment should be isolated from the rest of the system. I want to reproduce and share the environment. Some type of virtualization is therefore required.
