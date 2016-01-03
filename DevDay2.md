@@ -22,8 +22,8 @@ The Docker Client installation provided a Virtualbox installation. I have previo
 
 The development setup steps for the VM environment:
 * start Oracle Virtualbox, startup the Win7 image
-* download and install a recent JDK 8
-* download install Eclipse Mars with modelling tools, latter is important for UMPLE
+* download and install a recent [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* download install [Eclipse Mars with modelling tools](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/mars1), latter is important for UMPLE
 * download install [Desktop GitHub](https://desktop.github.com/): since it requires a .NET 4.5 framework the installation took really long
 * install UMPLE Eclipse plugin, [instruction](https://github.com/umple/umple/wiki/InstallEclipsePlugin): this is just copy and paste into Eclipse's plugin dir
 * download and install [StarUML2](http://staruml.io/)
