@@ -12,8 +12,8 @@ This section describes an alternative workflow to graphical design UML models us
 
 The prerequisite is that you have an Eclipse project, which is under GitHub control.
 This is the workflow. 
-# add a new UMPLE file to the project
-# commit the file and push it into the repository
-# run your web browser, e.g. Firefox, as an external tool while having the .ump file selected
-# the web browser loads .ump file from the repository into the UMPLE online tool for editing
-# ...
+* add a new UMPLE file to the project
+* commit the file and push it into the repository
+* run your web browser, e.g. Firefox, as an external tool while having the .ump file selected
+* the web browser loads .ump file from the repository into the UMPLE online tool for editing
+* ...
