@@ -9,7 +9,7 @@ My host system is a Windows 10 box. My development environment should be isolate
 
 I decided to go for Docker due to my interest in this technology. For running Docker on Windows [VirtualBox](https://www.virtualbox.org/) is required. In the case, it does not work out, it is easy to switch to a full system virtualization.
 
-### Docker
+## Docker
 Under Windows Docker can be easily setup using [docker machine](https://docs.docker.com/machine/). Please note to check whether the virtualization capability of your system is enabled. Best is to download the Docker Client including Virtualbox, Docker Machine, Kitematic etc. I followed the [instructions for Windows](https://docs.docker.com/engine/installation/windows/). Basically, everything runs automatically.
 
 After the installation I started Kitematic. It starts the Boot2Docker VM and afterwards an image can be downloaded.
@@ -17,7 +17,7 @@ I started to download an image with Eclipse installed. The download took very lo
 
 My dev environment will need more than a single application. Docker will probably require me to iterate through writing and testing Dockerfiles. Furthermore, files need to be shared between the apps. I realized that Docker may take me too long to setup everything. At this point I stopped using Docker. 
 
-### Virtual Machine
+## Virtual Machine
 The Docker Client installation provided a Virtualbox installation. I have previously virtualized my old Win7 laptop and simply use that image to continue. Regarding Vagrant, I used Vagrant under Linux beforehand, but haven't tried it under Windows yet. My image booted up and I could continue with the setup.
 
 The development setup steps for the VM environment:
