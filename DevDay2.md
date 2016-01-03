@@ -1,6 +1,6 @@
 # Dev Day 2
 
-Next, I will setup the development environment. All code is developed in Java using Eclipse as IDE. 
+Next, I will setup the development environment. All code is developed in Java using Eclipse as IDE. Downloading and installing the stuff takes longer than expected. 
 
 ## Environment
 My host system is a Windows 10 box. My development environment should be isolated from the rest of my system. I also want to reproduce and share the environment. So, virtualization is the way to go. The options are
@@ -13,15 +13,18 @@ I decided to go for Docker due to my interest in this technology. For running Do
 Under Windows Docker can be easily setup using [docker machine](https://docs.docker.com/machine/). Please note to check whether the virtualization capability of your system is enabled. Best is to download the Docker Client including Virtualbox, Docker Machine, Kitematic etc. I followed the [instructions for Windows](https://docs.docker.com/engine/installation/windows/). Basically, everything runs automatically.
 
 After the installation I started Kitematic. It starts the Boot2Docker VM and afterwards an image can be downloaded.
-I started to download an image with Eclipse installed. At this point I stopped using Docker. The download took very long and in the meanwhile I found [some articles](https://hub.docker.com/r/joemat/docker-eclipse-for-rcp/) about running GUI apps in Docker using X11 sockets. 
+I started to download an image with Eclipse installed. The download took very long and meanwhile I found [some articles](https://hub.docker.com/r/joemat/docker-eclipse-for-rcp/) about running GUI apps in Docker using X11 sockets. Since I use Windows I wonder whether using Remote Desktop could be used instead of X11 sockets. [Virtualbox provides a RDP Server](https://www.virtualbox.org/manual/ch07.html) for each VM. I haven't tested it yet.
 
-Since I use Windows I wonder whether using Remote Desktop could be used instead of X11 sockets. [Virtualbox provides a RDP Server](https://www.virtualbox.org/manual/ch07.html) for each VM. I haven't tested it yet.
+My dev environment will need more than a single application. Docker will probably require me to iterate through writing and testing Dockerfiles. Furthermore, files need to be shared between the apps. I realized that Docker may take me too long to setup everything. At this point I stopped using Docker. 
 
 ### Virtual Machine
-The Docker Client installation provided a Virtualbox installation. I have previously virtualized my old Win7 laptop and simply took to this image to continue. Regarding Vagrant, I used Vagrant under Linux beforehand, but haven't tried it under Windows yet. 
+The Docker Client installation provided a Virtualbox installation. I have previously virtualized my old Win7 laptop and simply use that image to continue. Regarding Vagrant, I used Vagrant under Linux beforehand, but haven't tried it under Windows yet. My image booted up and I could continue with the setup.
 
 The development setup steps for the VM environment:
 * start Oracle Virtualbox, startup the Win7 image
-* install Eclipse Mars with modelling tools, later is important for UMPLE
-* install [Desktop GitHub](https://desktop.github.com/)
-* install UMPLE Eclipse plugin, [instruction](https://github.com/umple/umple/wiki/InstallEclipsePlugin)
+* download and install a recent JDK 8
+* download install Eclipse Mars with modelling tools, latter is important for UMPLE
+* download install [Desktop GitHub](https://desktop.github.com/): since it requires a .NET 4.5 framework the installation took really long
+* install UMPLE Eclipse plugin, [instruction](https://github.com/umple/umple/wiki/InstallEclipsePlugin): this is just copy and paste into Eclipse's plugin dir
+* download and install [StarUML2](http://staruml.io/)
+
