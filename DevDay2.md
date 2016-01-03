@@ -10,5 +10,18 @@ My host system is a Windows 10 box. My development environment should be isolate
 I decided to go for Docker due to my interest in this technology. For running Docker on Windows [VirtualBox](https://www.virtualbox.org/) is required. In the case, it does not work out, it is easy to switch to a full system virtualization.
 
 ### Docker
-Under Windows Docker can be easily setup using [docker machine](https://docs.docker.com/machine/). I downloaded VirtualBox and the Docker Toolbox and followed the instructions. Please note to check whether the virtualization capability of your system is enabled.
+Under Windows Docker can be easily setup using [docker machine](https://docs.docker.com/machine/). Please note to check whether the virtualization capability of your system is enabled. Best is to download the Docker Client including Virtualbox, Docker Machine, Kitematic etc. I followed the [instructions for Windows](https://docs.docker.com/engine/installation/windows/). Basically, everything runs automatically.
 
+After the installation I started Kitematic. It starts the Boot2Docker VM and afterwards an image can be downloaded.
+I started to download an image with Eclipse installed. At this point I stopped using Docker. The download took very long and in the meanwhile I found [some articles](https://hub.docker.com/r/joemat/docker-eclipse-for-rcp/) about running GUI apps in Docker using X11 sockets. 
+
+Since I use Windows I wonder whether using Remote Desktop could be used instead of X11 sockets. [Virtualbox provides a RDP Server](https://www.virtualbox.org/manual/ch07.html) for each VM. I haven't tested it yet.
+
+### Virtual Machine
+The Docker Client installation provided a Virtualbox installation. I have previously virtualized my old Win7 laptop and simply took to this image to continue. Regarding Vagrant, I used Vagrant under Linux beforehand, but haven't tried it under Windows yet. 
+
+The development setup steps for the VM environment:
+* start Oracle Virtualbox, startup the Win7 image
+* install Eclipse Mars with modelling tools, later is important for UMPLE
+* install [Desktop GitHub](https://desktop.github.com/)
+* install UMPLE Eclipse plugin, [instruction](https://github.com/umple/umple/wiki/InstallEclipsePlugin)
