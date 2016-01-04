@@ -14,12 +14,12 @@ It is worth to note that these ramp up activities output basically text framing 
 My first idea was to put them together and simply hack some tutorial examples. However, a better experience is gained to run through the basic software development activities. Finally, a documentation of this experience helps to understand some decisions and to find out how disparate technologies work together in a dev environment.
 
 Some technologies / approaches I found interesting
-* user stories
-* rapid software development using UML
-* microservices
-* Github based software versioning 
-* Kanban styled issue/activity tracking 
-* automatic test generation
+* [user stories](DevDay1#user-story-mapping)
+* rapid software development using [UML](DevDay1#uml)
+* [microservices](DevDay1#microservices)
+* Github based [software versioning](DevDay1#github)
+* Kanban styled [issue/activity tracking](DevDay1#issue-tracking)
+* [automatic test generation](DevDay1#unit-test-generation)
 Some of them I have already used, but often in single instances and not throughout an entire project. 
 
 ## GitHub
@@ -35,7 +35,7 @@ There is no final conclusion. So, I decided to go for a flat structure, e.g. eac
 A feature required to track and trace concrete work items. I did know [Trello](http://www.trello.com) before and I am a fan of this type of organization. I learned that there are similar approaches for Github, namely [waffle.io](http://waffle.io). There is also the possibility to connect Trello with Github, i.e. Trello cards become Github issues and vice versa and stay in sync when they change their status. The easiest way is to get a Trello business account (paid account), because Trello supports Github. There are other approaches to achieve this with the free Trello accounts. Just search github. However, I didn't want to spend too much time on the setup and went to waffle.io, which nicely and tightly integrates with Github. 
 
 ### Dev Journal
-Github also contains the wiki pages for this development journal documenting my activities.
+Github also contains the [wiki pages](Home) for this development journal documenting my activities.
 
 ## Tools
 The ultimate promise of using tools and processes is to develop better quality software faster. This establishes a software engineering process. 
@@ -87,3 +87,5 @@ Despite the low detection rate, no one likes to start from scratch when writing 
 Java will be the primary programming language. [Eclipse](https://eclipse.org/) will be the primary IDE, because for most of the aforementioned technologies there is an Eclipse pluging available.
 
 The development environment should be isolated from the rest of the system. I want to reproduce and share the environment. Some type of virtualization is therefore required.
+
+[More information](DevDay2) in the development environment.
