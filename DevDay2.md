@@ -28,5 +28,5 @@ The development setup steps for the VM environment:
 * download install [Desktop GitHub](https://desktop.github.com/): since it requires a .NET 4.5 framework the installation took really long
 * install UMPLE Eclipse plugin, [instruction](https://github.com/umple/umple/wiki/InstallEclipsePlugin): this is just copy and paste into Eclipse's plugin dir
 * download and install [StarUML2](http://staruml.io/)
-* download and install the [Markdown editor](https://marketplace.eclipse.org/content/markdown-text-editor) and the [GFM viewer](https://marketplace.eclipse.org/content/github-flavored-markdown-viewer-plugin-eclipse)
+* download and install the [Markdown editor](https://marketplace.eclipse.org/content/markdown-text-editor) and the [GFM viewer](https://marketplace.eclipse.org/content/github-flavored-markdown-viewer-plugin-eclipse) for editing GitHub markdown and wiki pages
 * install of tools for automatic unit test generation is still pending
