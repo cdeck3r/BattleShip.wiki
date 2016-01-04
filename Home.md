@@ -3,9 +3,11 @@
 This wiki documents my experience with the previously proposed technology mix for the development of a BattleShip clone. The objective is to evaluate the development process. As an expected result, the learning curve and the quality of the interplay of the tools and technologies is described.
 
 ## Causes of Friction
+This is a summary of some difficulties I found while using the proposed technology mix. 
 
-* Use of Docker under Windows
-* Docker and GUI apps
+* Use of Docker under Windows, [[DevDay2]]
+* Docker and GUI apps, [[DevDay2]]
+* UMPLE and graphical UML design in Eclipse, [[DevDay3]]
 
 ## [Day 1](DevDay1)
 
