@@ -20,7 +20,7 @@ Summary
 * Docker vs. VM on Windows
 * Installation of the dev environment
 
-## Day 3
+## [Day 3](DevDay3)
 
 Summary
 * First steps Using UMPLE and Eclipse in the dev environment
