@@ -2,6 +2,11 @@
 
 This wiki documents my experience with the previously proposed technology mix for the development of a BattleShip clone. The objective is to evaluate the development process. As an expected result, the learning curve and the quality of the interplay of the tools and technologies is described.
 
+## Causes of Friction
+
+* Use of Docker under Windows
+* Docker and GUI apps
+
 ## [Day 1](DevDay1)
 
 Summary
