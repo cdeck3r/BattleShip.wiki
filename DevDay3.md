@@ -27,12 +27,12 @@ The workflow utilizes the External Tools Configuration of Eclipse. Create a new 
 
 The UMPLE manual contains [instructions](http://cruise.eecs.uottawa.ca/umple/UsingUmpleOnline.html) for loading remote files into UmpleOnline. Unfortunately, the EGit plugin provides a limited set of git related variables. So, the GitHub link to the repository in the argument above is still hard-coded. 
 
-[[blob/master/img/ext_tool_config.png]]    
+[[img/ext_tool_config.png]]    
 
 Running the UmpleOnline external program on an .ump file will open the web browser and load the file. 
 
-[[blob/master/img/UmpleOnline_run.png]]
+[[img/UmpleOnline_run.png]]
 
 After editing the file, open the source and copy and paste the code back into Eclipse.  
 
-[[blob/master/img/UmpleOnline_save.png]]
+[[img/UmpleOnline_save.png]]
