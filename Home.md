@@ -5,8 +5,8 @@ This wiki documents my experience with the previously proposed technology mix fo
 ## Causes of Friction
 This is a summary of some difficulties I found while using the proposed technology mix. 
 
-* Use of Docker under Windows, [[DevDay2]]
-* Docker and GUI apps, [[DevDay2]]
+* Use of Docker under Windows, [DevDay2](DevDay2#docker)
+* Docker and GUI apps, [DevDay2](DevDay2#docker)
 * UMPLE and graphical UML design in Eclipse, [DevDay](DevDay3#graphical-umple-design-using-eclipse)
 
 ## [Day 1](DevDay1)
