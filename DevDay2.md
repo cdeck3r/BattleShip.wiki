@@ -2,7 +2,7 @@
 
 Next, I will setup the development environment. All code is developed in Java using Eclipse as IDE. Downloading and installing the stuff takes longer than expected. 
 
-## Environment
+## Environment Choices
 My host system is a Windows 10 box. My development environment should be isolated from the rest of my system. I also want to reproduce and share the environment. So, virtualization is the way to go. The options are
 * System virtualization using [Vagrant](https://www.vagrantup.com/) to automate the process
 * Application virtualization using [Docker](https://www.docker.com/)
@@ -20,6 +20,7 @@ My dev environment will need more than a single application. Docker will probabl
 ## Virtual Machine
 The Docker Client installation provided a Virtualbox installation. I have previously virtualized my old Win7 laptop and simply use that image to continue. Regarding Vagrant, I used Vagrant under Linux beforehand, but haven't tried it under Windows yet. My image booted up and I could continue with the setup.
 
+## Dev Environment Configuration
 The development setup steps for the VM environment:
 * start Oracle Virtualbox, startup the Win7 image
 * download and install a recent [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
@@ -27,5 +28,5 @@ The development setup steps for the VM environment:
 * download install [Desktop GitHub](https://desktop.github.com/): since it requires a .NET 4.5 framework the installation took really long
 * install UMPLE Eclipse plugin, [instruction](https://github.com/umple/umple/wiki/InstallEclipsePlugin): this is just copy and paste into Eclipse's plugin dir
 * download and install [StarUML2](http://staruml.io/)
+* download and install the [Markdown editor](https://marketplace.eclipse.org/content/markdown-text-editor) and the [GFM viewer](https://marketplace.eclipse.org/content/github-flavored-markdown-viewer-plugin-eclipse)
 * install of tools for automatic unit test generation is still pending
-
