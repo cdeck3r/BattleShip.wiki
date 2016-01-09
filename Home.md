@@ -13,7 +13,7 @@ This is a summary of some difficulties I found while using the proposed technolo
 
 Summary
 * Idea and background
-* Description of tool selections
+* Technology mix: description of tool selections
 * Initial project ramp up
 
 ## [Day 2](DevDay2)
