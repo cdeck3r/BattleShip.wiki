@@ -43,7 +43,7 @@ If you have already a project, which does not use gradle, then add a ``build.gra
 **Important**
 > Before starting to use gradle make sure you have created an appropriate `.gitignore` file and place it into the project's root dir. You may generate one using https://www.gitignore.io/.
 
-
+See the project's configuration for the `.gitignore` file below.
 [[img/gitignore.png]]
 
 This is the file generated for the Battleship project.
