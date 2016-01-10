@@ -8,7 +8,7 @@ This is a summary of some difficulties I found while using the proposed technolo
 * Use of Docker under Windows, [DevDay2](DevDay2#docker)
 * Docker and GUI apps, [DevDay2](DevDay2#docker)
 * UMPLE and graphical UML design in Eclipse, [DevDay3](DevDay3#graphical-umple-design-using-eclipse)
-* Gradle, [DevDay2](DevDay3#gradle-build-system)
+* Gradle, [DevDay2](DevDay2#gradle-build-system)
 
 ## [Day 1](DevDay1)
 

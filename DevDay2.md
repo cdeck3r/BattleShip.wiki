@@ -37,15 +37,15 @@ The development setup steps for the VM environment:
 The Eclipse environment includes the [gradle plugin from Buildship](http://projects.eclipse.org/projects/tools.buildship). Gradle is used to build the project and to generate further UMPLE output, e.g. UML and statechart diagrams from UMPLE files.
 
 If you have already a project, which does not use gradle, then add a ``build.gradle`` file in the project root and import the existing _open_ project as the _same_ gradle project in Eclipse. The project will get a gradle decoration when successful.
+
 [[img\gradle_decoration.png]] 
 
 **Important**
-```
-Before starting to use gradle make sure you have created an appropriate `.gitignore` file and place it into the project's root dir. You may generate one using https://www.gitignore.io/.
-```
+> Before starting to use gradle make sure you have created an appropriate `.gitignore` file and place it into the project's root dir. You may generate one using https://www.gitignore.io/.
+
 
 [[img/gitignore.png]]
 
 This is the file generated for the Battleship project.
 
-(https://raw.githubusercontent.com/cdeck3r/BattleShip/umpletest/.gitignore)
+[[https://raw.githubusercontent.com/cdeck3r/BattleShip/umpletest/.gitignore]]
