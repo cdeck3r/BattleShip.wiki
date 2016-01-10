@@ -38,7 +38,7 @@ The Eclipse environment includes the [gradle plugin from Buildship](http://proje
 
 If you have already a project, which does not use gradle, then add a ``build.gradle`` file in the project root and import the existing _open_ project as the _same_ gradle project in Eclipse. The project will get a gradle decoration when successful.
 
-[[img\gradle_decoration.png]] 
+[[img/gradle_decoration.png]] 
 
 **Important**
 > Before starting to use gradle make sure you have created an appropriate `.gitignore` file and place it into the project's root dir. You may generate one using https://www.gitignore.io/.
